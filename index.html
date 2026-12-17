@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10101a">
+<title>PRT Instagram Panel</title>
+<style>
+:root{--bg:#0d0d16;--panel:#171725;--panel2:#202033;--text:#f6f4ff;--muted:#aaa8bf;--accent:#a78bfa;--accent2:#ec4899;--line:#303047;--good:#34d399}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#38204b 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{position:sticky;top:0;background:#10101aeF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+.wrap{max-width:1100px;margin:auto;padding:16px 20px}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:850;font-size:20px;letter-spacing:.2px}.brand span{color:var(--accent)}nav{display:flex;gap:8px;flex-wrap:wrap}button,.btn{border:0;border-radius:10px;padding:10px 14px;background:linear-gradient(100deg,var(--accent),var(--accent2));color:white;font-weight:700;cursor:pointer;text-decoration:none}button.secondary,.btn.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--text)}
+.hero{padding:58px 0 34px;display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center}.eyebrow{color:#d8b4fe;font-weight:700}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:12px 0}.hero p,.muted{color:var(--muted)}.preview{background:linear-gradient(145deg,#29203d,#171725);border:1px solid #4a3763;border-radius:22px;padding:22px;box-shadow:0 18px 55px #0006}.metric{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #ffffff18}.metric:last-child{border:0}.pill{display:inline-block;padding:5px 9px;border-radius:99px;background:#153d34;color:#8af0c6;font-size:12px;font-weight:700}
+section{padding:28px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.section-head h2{margin:0;font-size:25px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.card h3{margin:8px 0}.icon{font-size:25px}.price{font-weight:800;color:#d8b4fe}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-weight:650}.field input,.field select,.field textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#10101a;color:var(--text);font:inherit}.notice{border:1px solid #66502b;background:#2b2417;color:#f5d99a;border-radius:12px;padding:13px;margin:14px 0}.hidden{display:none!important}.dashboard{display:grid;grid-template-columns:1fr 1fr;gap:14px}.order{border-bottom:1px solid var(--line);padding:10px 0}.order:last-child{border:0}footer{border-top:1px solid var(--line);color:var(--muted);margin-top:30px;padding:25px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:35px}.grid{grid-template-columns:1fr}.dashboard{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.section-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">PRT <span>Instagram Panel</span></div><nav><a class="btn secondary" href="#services">Services</a><a class="btn secondary" href="#dashboard">Dashboard demo</a><a class="btn" href="#start">Get started</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+ <div><div class="eyebrow">GROW WITH PURPOSE • PRT</div><h1>Build your Instagram presence the right way.</h1><p>Practical tools for content planning, profile improvement and audience growth—without fake followers, bots or password collection.</p><div class="actions"><a class="btn" href="#services">Explore services</a><a class="btn secondary" href="#start">Request a service</a></div></div>
+ <div class="preview"><div class="pill">PRT PANEL PREVIEW</div><div class="metric"><span>Profile improvement</span><strong>Available</strong></div><div class="metric"><span>Content planning</span><strong>Available</strong></div><div class="metric"><span>Reels strategy</span><strong>Available</strong></div><div class="metric"><span>Fake engagement</span><strong>Not offered</strong></div></div>
+</div>
+<section id="services"><div class="section-head"><div><div class="eyebrow">SERVICE CATALOGUE</div><h2>Choose a growth service</h2></div><span class="muted">Demo catalogue · no payment enabled</span></div>
+<div class="grid">
+ <article class="card"><div class="icon">🔎</div><h3>Instagram profile audit</h3><p class="muted">Review bio, profile presentation and discoverability with practical recommendations.</p><div class="price">Request a quote</div><button onclick="choose('Instagram profile audit')">Select service</button></article>
+ <article class="card"><div class="icon">🗓️</div><h3>Content calendar</h3><p class="muted">Plan consistent posts and Reels around your topic and audience.</p><div class="price">Request a quote</div><button onclick="choose('Content calendar')">Select service</button></article>
+ <article class="card"><div class="icon">🎬</div><h3>Reels growth strategy</h3><p class="muted">Ideas, hooks and publishing guidance to help reach real viewers.</p><div class="price">Request a quote</div><button onclick="choose('Reels growth strategy')">Select service</button></article>
+ <article class="card"><div class="icon">✍️</div><h3>Caption and hashtag research</h3><p class="muted">Relevant caption ideas and topic-based hashtag research.</p><div class="price">Request a quote</div><button onclick="choose('Caption and hashtag research')">Select service</button></article>
+ <article class="card"><div class="icon">📊</div><h3>Insights review</h3><p class="muted">Understand available Instagram Insights and identify improvement areas.</p><div class="price">Request a quote</div><button onclick="choose('Insights review')">Select service</button></article>
+ <article class="card"><div class="icon">🎨</div><h3>Post design plan</h3><p class="muted">A visual direction and post ideas for a consistent profile identity.</p><div class="price">Request a quote</div><button onclick="choose('Post design plan')">Select service</button></article>
+</div></section>
+<section id="start"><div class="section-head"><div><div class="eyebrow">SERVICE REQUEST</div><h2>Request a service</h2></div></div>
+<div class="card"><div class="notice">This is a front-end demo. The form does not send or store your details yet. We will connect a secure backend before accepting real users or payments. Never enter your Instagram password here.</div>
+<form id="requestForm"><div class="field"><label for="service">Service</label><select id="service" required><option value="">Choose a service</option><option>Instagram profile audit</option><option>Content calendar</option><option>Reels growth strategy</option><option>Caption and hashtag research</option><option>Insights review</option><option>Post design plan</option></select></div>
+<div class="field"><label for="handle">Instagram username (optional)</label><input id="handle" placeholder="@yourusername" maxlength="30"></div>
+<div class="field"><label for="notes">What would you like help with?</label><textarea id="notes" rows="3" placeholder="Tell us your goal (do not include passwords)."></textarea></div><button type="submit">Preview request</button></form><p id="feedback" class="muted" role="status"></p></div>
+</section>
+<section id="dashboard"><div class="section-head"><div><div class="eyebrow">DEMO ONLY</div><h2>Panel dashboard preview</h2></div><span class="pill">Sample data</span></div>
+<div class="dashboard"><div class="card"><h3>Account overview</h3><div class="metric"><span>Wallet balance</span><strong>₹0.00</strong></div><div class="metric"><span>Total requests</span><strong>0</strong></div><div class="metric"><span>Account status</span><strong>Preview</strong></div></div><div class="card"><h3>Recent activity</h3><p class="muted">No requests yet. Choose a service above to preview a request.</p></div></div>
+</section>
+<footer>© 2026 PRT Instagram Panel · Demo website. Instagram is a trademark of Meta. PRT is not affiliated with or endorsed by Instagram.</footer>
+</main>
+<script>
+function choose(name){document.getElementById('service').value=name;document.getElementById('start').scrollIntoView({behavior:'smooth'});}
+document.getElementById('requestForm').addEventListener('submit',function(e){e.preventDefault();const service=document.getElementById('service').value;if(!service){document.getElementById('feedback').textContent='Please choose a service.';return;}document.getElementById('feedback').textContent='Demo preview only: your "'+service+'" request is ready to review. Nothing has been sent or saved.';});
+</script>
+</body></html>
